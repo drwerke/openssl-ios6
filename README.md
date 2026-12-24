@@ -17,8 +17,8 @@ This is not an official OpenSSL project, and it is not affiliated with OpenSSL o
 | OpenSSL | 3.5.10 |
 | iPhone 3GS, iOS 6.1.6 (armv7) | `ssltest` passes, profile `tls`: same results as on a computer, TLS 1.3 connections |
 | In an app | Used by [PLX6amp](https://github.com/drwerke/PLX6amp) 0.4.0: about 40 minutes of music streaming over TLS on the 3GS, no errors |
-| armv7s (iPhone 5, iPad 4) | Compiled and checked, **never run** |
-| Profile `full` | Compiled and checked, **never run** |
+| | [Legacygram](https://github.com/drwerke/legacygram) (from 0.4.0, not released yet), profile `full`: crypto, DTLS and SRTP self-tests pass, one voice call |
+| iPad 4, iOS 6.1.3 (armv7s) | Legacygram, profile `full`: the same self-tests pass. `ssltest` never run |
 
 ## Build
 
